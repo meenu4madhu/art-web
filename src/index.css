@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.bg-video {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.overlay-content {
+  position: absolute;
+  top: 50%;
+  right: 40%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+ 
+  z-index: 10;
+}
+
+:root{
+    --slide-count:4;
+    --slide-height:150px;
+    --slide-width:320px;
+    --gap:10px;
+    --time:50s
+
+}
+img {
+display: block;
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+.artist-slider .slick-slide {
+          opacity: 0.4;
+          transform: scale(0.8);
+          transition: all 0.3s ease;
+         
+        }
+        .artist-slider .slick-center {
+          transform: scale(1);
+          opacity: 1;
+          background-color: rgb(184, 182, 182);
+          border-radius: 20%;
+          
+        }
+        .slider-card {
+          border-radius: 20px;
+        }
+
+        .marquee {
+  display: flex;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll-right-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
